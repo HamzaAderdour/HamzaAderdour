@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 264" width="960" height="264" role="img" aria-labelledby="title">
+  <title id="title">Engineering stack matrix</title>
+  <rect x="1" y="1" width="958" height="262" rx="18" fill="#09090B" stroke="#29363A" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <path d="M32 73h896" stroke="#20272B"/>
+    <text x="37" y="54" font-size="17" font-weight="650" fill="#79E7C4">DATA &amp; APIS</text>
+    <rect x="393" y="30" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="470" y="54" text-anchor="middle" font-size="19" fill="#F4F4F5">Python</text>
+    <rect x="566" y="30" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="643" y="54" text-anchor="middle" font-size="19" fill="#F4F4F5">FastAPI</text>
+    <path d="M32 128h896" stroke="#20272B"/>
+    <text x="37" y="109" font-size="17" font-weight="650" fill="#67E8F9">STORAGE &amp; RETRIEVAL</text>
+    <rect x="393" y="85" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="470" y="109" text-anchor="middle" font-size="19" fill="#F4F4F5">PostgreSQL</text>
+    <rect x="566" y="85" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="643" y="109" text-anchor="middle" font-size="19" fill="#F4F4F5">Qdrant</text>
+    <path d="M32 183h896" stroke="#20272B"/>
+    <text x="37" y="164" font-size="17" font-weight="650" fill="#79E7C4">STREAMING &amp; ORCHESTRATION</text>
+    <rect x="393" y="140" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="470" y="164" text-anchor="middle" font-size="19" fill="#F4F4F5">Apache Kafka</text>
+    <rect x="566" y="140" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="643" y="164" text-anchor="middle" font-size="19" fill="#F4F4F5">Airflow</text>
+    <text x="37" y="219" font-size="17" font-weight="650" fill="#67E8F9">PLANNING, UI &amp; DELIVERY</text>
+    <rect x="393" y="195" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="470" y="219" text-anchor="middle" font-size="19" fill="#F4F4F5">Anaplan</text>
+    <rect x="566" y="195" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="643" y="219" text-anchor="middle" font-size="19" fill="#F4F4F5">React</text>
+    <rect x="739" y="195" width="154" height="36" rx="9" fill="#13181B" stroke="#273338"/>
+    <text x="816" y="219" text-anchor="middle" font-size="19" fill="#F4F4F5">Docker</text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+name: Publish contribution snake
+
+on:
+  schedule:
+    - cron: '41 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake-output
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Generate light and dark SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: HamzaAderdour
+          github_token: ${{ github.token }}
+          outputs: |
+            ${{ runner.temp }}/github-snake.svg?palette=github-light
+            ${{ runner.temp }}/github-snake-dark.svg?palette=github-dark
+      - name: Publish to the output branch
+        shell: bash
+        run: |
+          if git ls-remote --exit-code --heads origin refs/heads/output; then
+            git fetch origin refs/heads/output
+            git switch -C output FETCH_HEAD
+          else
+            status=$?
+            if [[ "$status" != 2 ]]; then
+              exit "$status"
+            fi
+            git switch --orphan output
+          fi
+          for asset in github-snake.svg github-snake-dark.svg; do
+            test -s "$RUNNER_TEMP/$asset"
+            cp "$RUNNER_TEMP/$asset" "$asset"
+            git add -- "$asset"
+          done
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update contribution snake'
+          git push origin HEAD:refs/heads/output

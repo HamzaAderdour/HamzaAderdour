@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 282" width="960" height="282" role="img" aria-labelledby="title description">
+  <title id="title">Hamza Aderdour</title>
+  <desc id="description">Data and AI Engineering, EPM and BI. Cycle d’Ingénieur IDSI, FST Mohammedia. Seeking Jan/Feb 2027 PFE.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#20272b" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="44%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="280" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="282" fill="#09090B"/>
+    <rect width="960" height="282" fill="url(#grid)"/>
+    <rect width="960" height="282" fill="url(#fade)"/>
+    <path d="M700 62h84l48 48h65M738 209h76l42-42h50M790 139h79" fill="none" stroke="url(#edge)" stroke-width="2" opacity=".55"/>
+    <path d="m784 62 30 77-76 70m94-99 24 57" fill="none" stroke="#23383b"/>
+    <g fill="#10B981"><circle cx="784" cy="62" r="4"/><circle cx="814" cy="139" r="5"/><circle cx="856" cy="167" r="4"/></g>
+    <g fill="#22D3EE"><circle cx="832" cy="110" r="4"/><circle cx="897" cy="110" r="3"/><circle cx="738" cy="209" r="4"/></g>
+    <rect x="48" y="45" width="38" height="3" rx="1.5" fill="url(#edge)"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="48" y="105" fill="#F4F4F5" font-size="56" font-weight="750">Hamza Aderdour</text>
+      <text x="50" y="151" fill="#D4D4D8" font-size="28" font-weight="550">Data &amp; AI Engineering <tspan fill="#10B981">|</tspan> EPM &amp; BI</text>
+      <text x="50" y="201" fill="#A1A1AA" font-size="20">Cycle d’Ingénieur IDSI · FST Mohammedia</text>
+      <text x="50" y="238" fill="#79E7C4" font-size="20" font-weight="600">Seeking Jan/Feb 2027 PFE</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="280" rx="18" fill="none" stroke="#29363A" stroke-width="2"/>
+</svg>
