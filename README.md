@@ -17,10 +17,10 @@ I’m seeking a final-year engineering internship (PFE) starting in January or F
 | [AeroVelo Cycling Medallion Data Warehouse](https://github.com/HamzaAderdour/sql-data-warehouse-project) | Internship | Data Engineering &amp; BI | Bronze-Silver-Gold · ERP + CRM Integration · FastAPI + React |
 | [Smart City IoT Streaming Pipeline Prototype](https://github.com/HamzaAderdour/smartCity_etlPipeline) | Internship | Data Engineering &amp; IoT | Kafka ingestion design · Airflow + Celery orchestration design · Elasticsearch + FastAPI architecture |
 | [Givenchy Retail Budgeting with Anaplan](https://github.com/HamzaAderdour/givenchy-anaplan-epm-case-study) | Internship | Enterprise Performance Management &amp; BI | Anaplan Retail Budgeting · Budget, R1 &amp; R2 Forecast Versions · Two Scrum Delivery Lots |
-| [BidConnect — Public Tender Architecture Case Study](https://github.com/HamzaAderdour/BidConnect) | Academic | Software Architecture &amp; Applied AI | Spring Boot + Angular · Kafka event-driven workflows · Qdrant RAG-assisted evaluation |
-| [Camunda 8 Wholesale Quote Automation](https://github.com/HamzaAderdour/camunda-bpmn-quote-automation) | Academic | Process Automation &amp; AI | Camunda 8 BPMN Orchestration · Solvency &amp; Quote Approval Routing · LLM-Assisted Quote Drafting |
-| [Moroccan Real Estate Automated Valuation Model](https://github.com/HamzaAderdour/moroccan-real-estate-avm) | Academic | Machine Learning &amp; Valuation | 30,000 Synthetic Property Records · Test R²: 0.950 Ridge · Test R²: 0.946 Random Forest |
-| [Hotel Cancellation and Booking Lead-Time Modeling in R](https://github.com/HamzaAderdour/hotel-cancellation-glm-r) | Academic | Statistical Modeling &amp; Regression | 0.871 Test ROC AUC (Logistic GLM) · 85.4% Test Sensitivity · Gamma Log-Link GLM: \~38-Day MAE |
+| [BidConnect — Public Tender Architecture Case Study](https://github.com/HamzaAderdour/BidConnect) | Personal | Software Architecture &amp; Applied AI | Spring Boot + Angular · Kafka event-driven workflows · Qdrant RAG-assisted evaluation |
+| [Camunda 8 Wholesale Quote Automation](https://github.com/HamzaAderdour/camunda-bpmn-quote-automation) | Personal | Process Automation &amp; AI | Camunda 8 BPMN Orchestration · Solvency &amp; Quote Approval Routing · LLM-Assisted Quote Drafting |
+| [Moroccan Real Estate Automated Valuation Model](https://github.com/HamzaAderdour/moroccan-real-estate-avm) | Personal | Machine Learning &amp; Valuation | 30,000 Synthetic Property Records · Test R²: 0.950 Ridge · Test R²: 0.946 Random Forest |
+| [Hotel Cancellation and Booking Lead-Time Modeling in R](https://github.com/HamzaAderdour/hotel-cancellation-glm-r) | Personal | Statistical Modeling &amp; Regression | 0.871 Test ROC AUC (Logistic GLM) · 85.4% Test Sensitivity · Gamma Log-Link GLM: \~38-Day MAE |
 
 <!-- PORTFOLIO-PROJECTS:END -->
 
